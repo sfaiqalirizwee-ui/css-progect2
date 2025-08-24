@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  background: #ff6200;
+  color: white;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+.price {
+  color: orange
+  /* font-weight: bold; */
+  margin-top: 0.5em;
+}
+
+nav a{
+  text-decoration: none;
+  color: white;
+}
+
+.cetagory{
+ text-align: left;
+}
+.container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #f5f5f5;
+}
+.card{
+  background-color: white;
+  height: 400px;
+  width: 270px;
+  margin: 50px;
+  border: 15% ;
+  text-align: center;
+  border: 15%;
+
+
+}
+.cardimage{
+  background-color: aqua;
+  height: 250px;
+  margin-bottom: 15px;
+  border-radius: 5%;
+
+}
+.footer{
+  height: 80px;
+  background-color: #ff6200;
+  text-align: center;
+  color: white;
+}
